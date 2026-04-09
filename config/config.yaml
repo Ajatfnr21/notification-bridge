@@ -1,0 +1,27 @@
+# Notification Bridge Configuration
+
+app:
+  name: "Notification Bridge"
+  version: "2.0.0"
+  debug: false
+
+features:
+  - Multi-platform
+  - Smart routing
+  - Fallbacks
+  - Tracking
+
+tech_stack:
+  - Redis
+  - Slack SDK
+  - Discord.py
+  - aiogram
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"
